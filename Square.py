@@ -16,6 +16,9 @@ class square:
         return self.length**3
     
     # its my new code.
+
+    def hello(self):
+        print("hello world");
     
 
     
