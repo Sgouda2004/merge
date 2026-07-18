@@ -7,3 +7,9 @@ class square:
         print("Length:",self.length)
         print("Area:",self.length**2)
         print("Perimeter:",self.length*4,"\n")
+
+    def squareoflength(self):
+        return self.length*self.length
+    
+    
+    
