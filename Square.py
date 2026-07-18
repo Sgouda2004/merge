@@ -2,7 +2,8 @@ class square:
     
     def __init__(self,length):
         self.length=length
-    
+        
+    # this is constructor
     def squareinfo(self):
         print("Length:",self.length)
         print("Area:",self.length**2)
@@ -14,6 +15,7 @@ class square:
     def cubeoflength(self):
         return self.length**3
     
+    # its my new code.
     
 
     
