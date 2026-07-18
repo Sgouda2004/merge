@@ -12,5 +12,10 @@ class square:
     def squareoflength(self):
         return self.length*self.length
     
+    def cubeoflength(self):
+        return self.length**3
+    
     # its my new code.
+    
+
     
